@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Reaction</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div>
+        <h1>Neon Reaction</h1>
+        <p class="sub">Click the orb before time runs out.</p>
+      </div>
+
+      <div class="hud">
+        <div class="pill"><span class="muted">Time</span> <b id="time">30</b></div>
+        <div class="pill"><span class="muted">Score</span> <b id="score">0</b></div>
+        <div class="pill"><span class="muted">Best</span> <b id="best">0</b></div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div id="arena" class="arena" aria-label="Game arena">
+        <button id="orb" class="orb" aria-label="Click target"></button>
+        <div id="burst" class="burst" aria-hidden="true"></div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" class="primary">Start</button>
+        <button id="resetBtn" class="ghost">Reset</button>
+        <p id="msg" class="msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Tip: Stay calm — accuracy beats panic 😈
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
